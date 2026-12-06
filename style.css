@@ -1,7 +1,5 @@
 
-/* =================================
-   CUTE INTERACTIVE WEBSITE FEATURES
-================================= */
+
 
 /* Smooth page appearance */
 body {
@@ -13,7 +11,7 @@ body {
     to { opacity: 1; }
 }
 
-/* Cute hover effect for cards */
+
 .content-card,
 .gallery-frame,
 .school-memory-frame,
@@ -31,7 +29,7 @@ body {
     box-shadow: 0 8px 20px rgba(220, 140, 170, 0.25);
 }
 
-/* Navigation hover */
+
 nav a {
     transition: 0.3s ease;
 }
@@ -41,7 +39,7 @@ nav a:hover {
     background: #fce4ed;
 }
 
-/* Floating kitten */
+
 .kitten-companion {
     position: fixed;
     bottom: 18px;
@@ -63,7 +61,7 @@ nav a:hover {
     50% { transform: translateY(-12px); }
 }
 
-/* Kitten message */
+
 .kitten-message {
     position: fixed;
     bottom: 115px;
@@ -85,7 +83,7 @@ nav a:hover {
     animation: pageAppear 0.3s ease;
 }
 
-/* Photo enlargement */
+
 .photo-lightbox {
     display: none;
     position: fixed;
@@ -123,7 +121,7 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* Clickable photo cursor */
+
 .gallery-frame img,
 .school-memory-frame img,
 .photo-frame img,
@@ -133,7 +131,7 @@ nav a:hover {
     cursor: zoom-in;
 }
 
-/* Interest cards */
+
 .interest-card {
     background: white;
     border: 2px solid #f4bfd2;
@@ -148,7 +146,6 @@ nav a:hover {
     box-shadow: 0 6px 18px rgba(220, 140, 170, 0.2);
 }
 
-/* Cute buttons */
 .cute-button {
     background: #f4bfd2;
     color: #75465a;
@@ -165,7 +162,7 @@ nav a:hover {
     transform: scale(1.05);
 }
 
-/* Mobile adjustment */
+
 @media (max-width: 600px) {
     .kitten-companion {
         width: 65px;
