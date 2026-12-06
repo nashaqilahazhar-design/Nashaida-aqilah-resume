@@ -7,6 +7,7 @@
     <title>Activities | Aqilah</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <div class="floating-decoration decoration-one">♡</div>
@@ -31,23 +32,21 @@
 
 <main>
 
-<section class="content-card">
-        <h2> Activities 🌷</h2>
-
-<p>
-    I have participated in several university activities, clubs and
-    programmes that have contributed to my personal development.
-    These experiences have helped me improve my communication,
-    teamwork, leadership and organisational skills while allowing
-    me to gain new experiences outside the classroom.
-</p>
+    <section class="content-card">
+        <h2>Activities 🌷</h2>
+        <p>
+            I have participated in several university activities, clubs and
+            programmes that have contributed to my personal development.
+            These experiences have helped me improve my communication,
+            teamwork, leadership and organisational skills while allowing
+            me to gain new experiences outside the classroom.
+        </p>
+    </section>
 
     <section class="content-card">
         <h2>Co-Curricular Activities 🌷</h2>
-
         <h3>Ahli Kesatria Negara</h3>
         <p>2024</p>
-
         <p>
             Participated as a member of Kesatria Negara
             as part of university co-curricular involvement.
@@ -56,10 +55,8 @@
 
     <section class="content-card">
         <h2>Club Membership 🎶</h2>
-
         <h3>Ahli Kelab Ghazal</h3>
         <p>2025</p>
-
         <p>
             Involved as a member of the university's
             Ghazal Club.
@@ -68,32 +65,47 @@
 
     <section class="content-card">
         <h2>Integrity Programme 📜</h2>
-
-        <h3>
-            Kursus Integriti dan Anti Rasuah (KIAR)
-        </h3>
-
+        <h3>Kursus Integriti dan Anti Rasuah (KIAR)</h3>
         <p>2025</p>
-
         <p>
             Participated in the Integrity and
             Anti-Corruption Course.
         </p>
     </section>
 
+    <!-- INTERACTIVE SURPRISE -->
+    <section class="content-card">
+        <h2>💌 A Little Surprise For You ♡</h2>
+
+        <p id="surpriseText">
+            Click the button to discover a little message!
+        </p>
+
+        <button class="cute-button" onclick="randomMessage()">
+            Give Me A Surprise ✨
+        </button>
+    </section>
+
 </main>
 
 <footer>Made with ♡ by Aqilah</footer>
 
-    
-<!-- CUTE KITTEN COMPANION -->
+<!-- CUTE KITTEN -->
 <div class="kitten-message" id="kittenMessage">
     Welcome to my little website! ♡
 </div>
 
-<div class="kitten-companion" onclick="toggleKittenMessage()">
-    <img src="https://media.tenor.com/9vRA7aYvH3AAAAAi/cat-cute.gif"
-         alt="Cute floating kitten">
+<div class="kitten-companion">
+    <button type="button" onclick="toggleKittenMessage()">
+        🐱
+    </button>
+</div>
+
+<!-- PHOTO ENLARGEMENT -->
+<div class="photo-lightbox" id="photoLightbox"
+     onclick="closePhoto()">
+    <button type="button" onclick="closePhoto()">×</button>
+    <img id="enlargedPhoto" src="" alt="Enlarged photo">
 </div>
 
 <script>
@@ -101,16 +113,22 @@ function toggleKittenMessage() {
     document.getElementById("kittenMessage")
         .classList.toggle("show");
 }
-</script>
 
-<!-- PHOTO ENLARGEMENT -->
-<div class="photo-lightbox" id="photoLightbox"
-     onclick="closePhoto()">
-    <button onclick="closePhoto()">×</button>
-    <img id="enlargedPhoto" src="" alt="Enlarged photo">
-</div>
+function randomMessage() {
+    const messages = [
+        "Thank you for visiting my website! ♡",
+        "Have a lovely day! 🌷",
+        "Keep learning and growing! ✨",
+        "Every little step counts! 💗",
+        "Welcome to my little world! 🐱"
+    ];
 
-<script>
+    const random = Math.floor(Math.random() * messages.length);
+
+    document.getElementById("surpriseText").textContent =
+        messages[random];
+}
+
 document.querySelectorAll(
     ".gallery-frame img, .school-memory-frame img, .photo-frame img, .family-frame img, .childhood-frame img, .school-photo-frame img"
 ).forEach(function(photo) {
@@ -124,8 +142,8 @@ function closePhoto() {
     document.getElementById("photoLightbox").classList.remove("show");
 }
 </script>
-</body>
-
 
 </body>
 </html>
+
+
