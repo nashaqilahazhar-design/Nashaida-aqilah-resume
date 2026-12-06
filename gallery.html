@@ -239,6 +239,49 @@
 
 <footer>Made with ♡ by Aqilah</footer>
 
+
+    
+<!-- CUTE KITTEN COMPANION -->
+<div class="kitten-message" id="kittenMessage">
+    Welcome to my little website! ♡
+</div>
+
+<div class="kitten-companion" onclick="toggleKittenMessage()">
+    <img src="https://media.tenor.com/9vRA7aYvH3AAAAAi/cat-cute.gif"
+         alt="Cute floating kitten">
+</div>
+
+<script>
+function toggleKittenMessage() {
+    document.getElementById("kittenMessage")
+        .classList.toggle("show");
+}
+</script>
+
+<!-- PHOTO ENLARGEMENT -->
+<div class="photo-lightbox" id="photoLightbox"
+     onclick="closePhoto()">
+    <button onclick="closePhoto()">×</button>
+    <img id="enlargedPhoto" src="" alt="Enlarged photo">
+</div>
+
+<script>
+document.querySelectorAll(
+    ".gallery-frame img, .school-memory-frame img, .photo-frame img, .family-frame img, .childhood-frame img, .school-photo-frame img"
+).forEach(function(photo) {
+    photo.addEventListener("click", function() {
+        document.getElementById("enlargedPhoto").src = this.src;
+        document.getElementById("photoLightbox").classList.add("show");
+    });
+});
+
+function closePhoto() {
+    document.getElementById("photoLightbox").classList.remove("show");
+}
+</script>
+</body>
+
+
 </body>
 </html>
 
