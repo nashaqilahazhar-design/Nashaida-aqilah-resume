@@ -149,7 +149,7 @@
 
         </section>
 
-<!-- MY LITTLE WORLD -->
+
 <section class="content-card">
 
     <h2>🎀 My Little World ♡</h2>
@@ -298,44 +298,6 @@
             Give Me a Message ✨
         </button>
 
-    </div>
-
-
-    <div class="interactive-box">
-        div class="interactive-box">
-
-        <h3>🐱 Mini Quiz About Me</h3>
-
-        <p><b>Which anime do I enjoy?</b></p>
-
-        <label>
-            <input type="radio" name="animeQuiz" value="Naruto">
-            Naruto
-        </label>
-
-        <br>
-
-        <label>
-            <input type="radio" name="animeQuiz" value="One Piece">
-            One Piece
-        </label>
-
-        <br>
-
-        <label>
-            <input type="radio" name="animeQuiz" value="Demon Slayer">
-            Demon Slayer
-        </label>
-
-        <br>
-
-        <button class="cute-button" onclick="checkQuiz()">
-            Check My Answer ♡
-        </button>
-
-        <p id="quizResult"></p>
-
-    </div>
 
 
 
@@ -439,39 +401,7 @@ function randomMessage() {
         "Never stop discovering new things! 🐱",
         "Believe in yourself! 💗"
     ];
-
-    const randomIndex = Math.floor(Math.random() * messages.length);
-
-    document.getElementById("surpriseText").textContent =
-        messages[randomIndex];
 }
-
-function checkQuiz() {
-    const answer = document.querySelector(
-        'input[name="animeQuiz"]:checked'
-    );
-
-    const result = document.getElementById("quizResult");
-
-    if (!answer) {
-        result.textContent = "Please choose an answer first! ♡";
-    } else if (answer.value === "One Piece") {
-        result.textContent = "Correct! You know my favourite anime! 🏴‍☠️";
-    } else {
-        result.textContent = "Not quite! The answer is One Piece! ♡";
-    }
-}
-
-function revealFact() {
-    const fact = document.getElementById("funFact");
-
-    if (fact.style.display === "none") {
-        fact.style.display = "block";
-    } else {
-        fact.style.display = "none";
-    }
-}
-</script>
 
 </body>
 </html>
