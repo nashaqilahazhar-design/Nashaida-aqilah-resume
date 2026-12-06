@@ -1,6 +1,33 @@
 
 
 
+.achievement-card {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: center;
+    background: #fff5f8;
+    border: 2px solid #f4bfd2;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(220, 140, 170, 0.15);
+}
+
+.achievement-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.achievement-card h3 {
+    color: #b76e8b;
+}
+
+.achievement-semester {
+    color: #d58aa7;
+    font-weight: bold;
+}
+
+
+
 .interactive-corner {
     text-align: center;
 }
