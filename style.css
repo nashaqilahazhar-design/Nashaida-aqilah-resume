@@ -1,4 +1,31 @@
 
+/* DEAN'S LIST PHOTO FRAME */
+
+.achievement-photo-frame {
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 12px;
+    background: white;
+    border: 4px solid #f4bfd2;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(220, 140, 170, 0.2);
+}
+
+.achievement-photo-frame img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.achievement-photo-frame p {
+    color: #b76e8b;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
 
 
 .achievement-card {
