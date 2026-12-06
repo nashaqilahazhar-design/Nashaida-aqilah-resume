@@ -149,6 +149,75 @@
 
         </section>
 
+<!-- MY LITTLE WORLD -->
+<section class="content-card">
+
+    <h2>🎀 My Little World ♡</h2>
+
+    <p>
+        Apart from my academic interests, I also enjoy
+        exploring games, anime and creative activities.
+        These interests allow me to relax and enjoy
+        different forms of storytelling and imagination.
+    </p>
+
+    <div class="photo-grid">
+
+        <div class="interest-card">
+            <h3>🎮 Genshin Impact</h3>
+
+            <img src="images/genshin.jpg"
+                 alt="Genshin Impact"
+                 style="width:100%; height:180px; object-fit:cover; border-radius:12px;">
+
+            <p>
+                I enjoy exploring Teyvat, discovering
+                different characters and following
+                the stories behind the game.
+            </p>
+
+            <button class="cute-button"
+                onclick="alert('Welcome to Teyvat! ✨')">
+                Explore Teyvat ♡
+            </button>
+        </div>
+
+        <div class="interest-card">
+            <h3>🏴‍☠️ One Piece</h3>
+
+            <img src="images/onepiece.jpg"
+                 alt="One Piece"
+                 style="width:100%; height:180px; object-fit:cover; border-radius:12px;">
+
+            <p>
+                I enjoy the adventures, friendships
+                and storytelling throughout the
+                One Piece world.
+            </p>
+
+            <button class="cute-button"
+                onclick="alert('Set sail for adventure! ☠️')">
+                Set Sail ♡
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="content-card">
+
+    <h2>💌 A Little Message For You</h2>
+
+    <p id="surpriseText">
+        Press the button to discover a surprise!
+    </p>
+
+    <button class="cute-button" onclick="randomMessage()">
+        Click Me! ✨
+    </button>
+
+</section>
+
 
 
         <section class="spotify-section">
@@ -205,6 +274,17 @@ function toggleKittenMessage() {
      onclick="closePhoto()">
     <button onclick="closePhoto()">×</button>
     <img id="enlargedPhoto" src="" alt="Enlarged photo">
+</div>
+
+
+<div class="kitten-message" id="kittenMessage">
+    Welcome to my little website! ♡
+</div>
+
+<div class="kitten-companion">
+    <button type="button" onclick="toggleKittenMessage()">
+        🐱
+    </button>
 </div>
 
 <script>
