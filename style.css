@@ -1203,3 +1203,31 @@ footer {
     }
 }
 
+
+/* ACADEMIC ACHIEVEMENT */
+.achievement-card {
+    text-align: center;
+}
+
+.achievement-message {
+    display: none;
+    background: #fff5f8;
+    border: 2px solid #f4bfd2;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    animation: pageAppear 0.5s ease;
+}
+
+.achievement-message.show {
+    display: block;
+}
+
+.achievement-card .cute-button {
+    background: #f4bfd2;
+    color: #75465a;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
