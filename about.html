@@ -323,59 +323,40 @@
          alt="Cute floating kitten">
 </div>
 
-<script>
-function toggleKittenMessage() {
-    document.getElementById("kittenMessage")
-        .classList.toggle("show");
-}
-</script>
 
-
-<div class="photo-lightbox" id="photoLightbox"
-     onclick="closePhoto()">
-    <button onclick="closePhoto()">×</button>
-    <img id="enlargedPhoto" src="" alt="Enlarged photo">
-</div>
-
-
-<div class="kitten-message" id="kittenMessage">
-    Welcome to my little website! ♡
-</div>
-
-<div class="kitten-companion">
-    <button type="button" onclick="toggleKittenMessage()">
-        🐱
-    </button>
-</div>
-
-<script>
-document.querySelectorAll(
-    ".gallery-frame img, .school-memory-frame img, .photo-frame img, .family-frame img, .childhood-frame img, .school-photo-frame img"
-).forEach(function(photo) {
-    photo.addEventListener("click", function() {
-        document.getElementById("enlargedPhoto").src = this.src;
-        document.getElementById("photoLightbox").classList.add("show");
-    });
-});
-
-function closePhoto() {
-    document.getElementById("photoLightbox").classList.remove("show");
-}
-    <script>
 function randomMessage() {
+
     const messages = [
-        "Keep learning and growing! 🌷",
-        "Every little step matters! ✨",
-        "Thank you for visiting my website! ♡",
-        "Never stop discovering new things! 🐱",
-        "Believe in yourself! 💗"
+
+        "Keep learning and growing. Your journey is meaningful! 🌷",
+
+        "Every small step brings you closer to your dreams. ♡",
+
+        "Believe in yourself, even when things seem difficult. ✨",
+
+        "Never stop discovering new things and exploring your creativity! 🎨",
+
+        "Your past experiences are part of your growth. Keep moving forward! 💗",
+
+        "Be proud of how far you have come and stay excited about where you are going! 🌸",
+
+        "Kindness and patience can make a beautiful difference. ♡",
+
+        "Take your time, enjoy the process and trust your journey. 🌷",
+
+        "Thank you for visiting my little corner of the internet! 🐱"
+
     ];
+
+    const randomIndex = Math.floor(Math.random() * messages.length);
+
+    document.getElementById("surpriseText").textContent =
+        messages[randomIndex];
+
 }
 
-</body>
-</html>
+
 </script>
-</body>
 
 
 </body>
