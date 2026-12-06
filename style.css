@@ -1,6 +1,78 @@
 
 
 
+.interactive-corner {
+    text-align: center;
+}
+
+.message-box {
+    background: linear-gradient(135deg, #fff5f8, #ffe8f0);
+    border: 2px solid #f4bfd2;
+    border-radius: 22px;
+    padding: 30px 20px;
+    margin: 25px auto;
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(220, 140, 170, 0.15);
+    transition: 0.3s ease;
+}
+
+.message-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(220, 140, 170, 0.2);
+}
+
+.message-decoration {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#surpriseText {
+    background: white;
+    color: #b76e8b;
+    border-radius: 15px;
+    padding: 22px;
+    min-height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    line-height: 1.7;
+    font-style: italic;
+    transition: 0.3s ease;
+}
+
+.message-box .cute-button {
+    display: inline-block;
+    background: #f4bfd2;
+    color: #75465a;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 22px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.message-box .cute-button:hover {
+    background: #edabc5;
+    transform: translateY(-3px);
+}
+
+.message-footer {
+    color: #b76e8b;
+    font-style: italic;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .message-box {
+        padding: 20px 15px;
+    }
+}
+
+
+
 .video-section .video-grid {
     display: grid;
     grid-template-columns: repeat(2, 220px);
