@@ -302,6 +302,7 @@
 
 
     <div class="interactive-box">
+        div class="interactive-box">
 
         <h3>🐱 Mini Quiz About Me</h3>
 
@@ -328,7 +329,7 @@
 
         <br>
 
-        <button class="cute-button" onclick="checkQuiz(one piece)">
+        <button class="cute-button" onclick="checkQuiz()">
             Check My Answer ♡
         </button>
 
@@ -337,15 +338,11 @@
     </div>
 
 
-    <div class="interactive-box">
 
-        <h3>🌷 A Fun Fact About Me</h3>
+</body>
+</html>
 
-        <p id="funFact" style="display:none;">
-            I enjoy drawing, sketching and creating my own
-            comic ideas during my free time! 🎨
-        </p>
-
+      
 
     </div>
 
@@ -433,6 +430,51 @@ document.querySelectorAll(
 function closePhoto() {
     document.getElementById("photoLightbox").classList.remove("show");
 }
+    <script>
+function randomMessage() {
+    const messages = [
+        "Keep learning and growing! 🌷",
+        "Every little step matters! ✨",
+        "Thank you for visiting my website! ♡",
+        "Never stop discovering new things! 🐱",
+        "Believe in yourself! 💗"
+    ];
+
+    const randomIndex = Math.floor(Math.random() * messages.length);
+
+    document.getElementById("surpriseText").textContent =
+        messages[randomIndex];
+}
+
+function checkQuiz() {
+    const answer = document.querySelector(
+        'input[name="animeQuiz"]:checked'
+    );
+
+    const result = document.getElementById("quizResult");
+
+    if (!answer) {
+        result.textContent = "Please choose an answer first! ♡";
+    } else if (answer.value === "One Piece") {
+        result.textContent = "Correct! You know my favourite anime! 🏴‍☠️";
+    } else {
+        result.textContent = "Not quite! The answer is One Piece! ♡";
+    }
+}
+
+function revealFact() {
+    const fact = document.getElementById("funFact");
+
+    if (fact.style.display === "none") {
+        fact.style.display = "block";
+    } else {
+        fact.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
 </script>
 </body>
 
