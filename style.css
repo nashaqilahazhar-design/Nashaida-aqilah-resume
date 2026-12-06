@@ -1,7 +1,3 @@
-
-
-
-/* Smooth page appearance */
 body {
     animation: pageAppear 0.8s ease;
 }
