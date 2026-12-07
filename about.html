@@ -268,9 +268,42 @@
         </section>
 
     </main>
+     
+<div id="photoLightbox" class="photo-lightbox">
 
+    <button type="button" onclick="closePhoto()">✕</button>
 
- 
+    <img id="enlargedPhoto" src="" alt="Enlarged Photo">
+
+</div>
+     
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const photos = document.querySelectorAll(
+        ".gallery-frame img, .school-memory-frame img, .photo-frame img, .family-frame img, .childhood-frame img, .school-photo-frame img"
+    );
+
+    photos.forEach(function(photo) {
+
+        photo.style.cursor = "zoom-in";
+
+        photo.addEventListener("click", function() {
+
+            document.getElementById("enlargedPhoto").src = this.src;
+
+            document.getElementById("photoLightbox").classList.add("show");
+
+        });
+
+    });
+
+});
+
+function closePhoto() {
+    document.getElementById("photoLightbox").classList.remove("show");
+}
+
 
     <footer>
         Made with ♡ by Aqilah
